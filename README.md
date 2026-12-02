@@ -57,3 +57,10 @@ https://github.com/KajinoHiyori/StickPanic
 就職作品1作目の3Dタワーディフェンスアクションゲームです。
 当校の学校祭に出展させていただきました。
 
+08 まるねことぽっぷこーん
+https://github.com/KajinoHiyori/MARUNEKO_TO_POPCORN
+<開発言語>	C++
+<開発環境>	DirextX9[visual studio2019]
+<制作期間>	2026年10月[1ヶ月]
+就職作品2作目のクォータニオンを用いたファーミングゲームです。
+
